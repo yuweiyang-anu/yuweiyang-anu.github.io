@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="446" height="612" viewBox="0 0 446 612">
+  <!-- Alpha mask in the original portrait's coordinate system. -->
+  <defs>
+    <filter id="fine"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="3.6"/></filter>
+  </defs>
+  <path fill="white" filter="url(#fine)" d="
+    M 105 266 L 94 258 L 94 251 L 105 247
+    Q 96 244 93 231 Q 82 198 89 177 Q 97 144 129 111
+    Q 143 85 177 77 Q 203 69 229 71 Q 258 73 274 99
+    Q 305 96 326 125 Q 361 163 361 204 Q 362 236 356 253
+    Q 368 275 352 307 L 344 322 Q 348 336 335 337
+    Q 331 369 305 401 L 305 445 L 317 472 L 149 475 L 161 435 L 163 418
+    Q 126.5 391 117 350 L 110 315 Q 98 292 104 269 Z"/>
+  <path fill="white" filter="url(#soft)" d="
+    M -12 544 L 42 516 Q 64 489 84 474 L 109 474 L 118 470
+    Q 124 455 142 450 Q 151 435 162 434 L 288 419 L 306 445
+    L 316 458 Q 331 461 344 476 L 358 478 L 369 488
+    Q 414 501 458 550 L 458 625 L -12 625 Z"/>
+</svg>

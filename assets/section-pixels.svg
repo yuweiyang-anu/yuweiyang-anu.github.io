@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96" shape-rendering="crispEdges">
+ <defs>
+  <path id="spark" d="M1 0h1v1h1v1H2v1H1V2H0V1h1Z"/>
+  <g id="trail">
+   <path fill="#9fc4f5" d="M3 8h10v1H3zm13 0h4v1h-4zm-8 4h7v1H8zm13 4h6v1h-6zm12-6h2v2h-2zm8 5h3v3h-3zm6-11h2v2h-2zm25 8h2v2h-2z"/>
+   <path fill="#6fc8c6" d="M18 12h8v1h-8zm-7 4h7v1h-7zm17-8h2v2h-2zm10 0h3v3h-3zm9 5h2v2h-2z"/>
+   <path fill="#629be2" d="M35 15h2v2h-2zm9-6h2v2h-2zm28 9h2v2h-2z"/>
+   <use href="#spark" x="70" y="4" fill="#f3af37"/>
+   <use href="#spark" x="51" y="17" fill="#86c9e3"/>
+   <path fill="#dceafb" d="M53 21h17v1H53z"/>
+  </g>
+ </defs>
+ <!-- Stacked papers with a folded corner and a miniature plot. -->
+ <use href="#trail"/>
+ <path fill="#75bdbf" d="M53 5h11v15H53z"/>
+ <path fill="#386bb4" d="M56 2h9v2h2v2h2v12H56z"/>
+ <path fill="#f5fbff" d="M57 3h7v4h4v10H57z"/>
+ <path fill="#9fc5fa" d="M65 4h1v2h-1zM59 8h7v1h-7zm0-2h4v1h-4z"/>
+ <path fill="#659cee" d="M59 13h2v2h-2zm6-3h2v5h-2z"/>
+ <path fill="#47bdb9" d="M62 11h2v4h-2z"/>
+ <!-- Terminal -->
+ <g transform="translate(0 24)">
+  <use href="#trail"/>
+  <path fill="#3467ac" d="M53 4h16v1h1v12H52V5h1zM50 18h22v1H50z"/>
+  <path fill="#b6d5ff" d="M53 5h16v2H53zM54 17h14v1H54z"/>
+  <path fill="#fff" d="M54 9h1v1h1v1h1v1h-1v1h-1v1h-1v-2h1v-1h-1z"/>
+  <path fill="#7bf1da" d="M59 13h5v1h-5zm8-3h1v4h-1z"/>
+  <path fill="#ffb94a" d="M54 5h2v1h-2z"/>
+ </g>
+ <!-- Mortarboard -->
+ <g transform="translate(0 48)">
+  <use href="#trail"/>
+  <path fill="#4078c2" d="M54 10h14v6h-3v2h-8v-2h-3z"/>
+  <path fill="#70a5ed" d="M49 9h3V7h4V5h4V4h3v1h4v2h4v2h2v2h-4v1h-4v2h-7v-2h-4v-1h-5z"/>
+  <path fill="#28558d" d="M49 10h5v1h4v1h7v-1h4v-1h4v1h-4v1h-4v2h-7v-2h-4v-1h-5z"/>
+  <path fill="#edaa32" d="M61 8h7v1h3v7h1v3h-3v-4h1v-5h-3V9h-6z"/>
+ </g>
+ <!-- Award ribbon -->
+ <g transform="translate(0 72)">
+  <use href="#trail"/>
+  <path fill="#407ace" d="M55 11h12v10h-2v-2h-2v-2h-4v2h-2v2h-2z"/>
+  <path fill="#e19c30" d="M57 2h8v2h2v2h1v6h-2v2h-2v1h-6v-1h-2v-2h-2V6h1V4h2z"/>
+  <path fill="#ffda7e" d="M58 3h6v2h2v7h-2v1h-6v-1h-2V5h2z"/>
+  <path fill="#fff" d="M60 4h2v3h3v2h-2v3h-1v-1h-2v1h-1V9h-2V7h3z"/>
+ </g>
+</svg>

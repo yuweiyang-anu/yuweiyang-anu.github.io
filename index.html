@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yuwei Yang · Multimodal AI Research</title>
+<meta name="description" content="Yuwei Yang studies how multimodal models use pixels and code to understand and generate structured visual content at the Australian National University.">
+<link rel="canonical" href="https://yuweiyang-anu.github.io/">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=ecd21">
+<script defer src="publications.js?v=ecd-fig2"></script><script defer src="people.js?v=profiles2"></script><script defer src="app.js?v=ecd-fig2"></script>
+</head>
+<body id="top">
+<svg style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</symbol>
+<symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="14" y="3" width="5" height="18" rx="1" />
+  <rect x="5" y="3" width="5" height="18" rx="1" />
+</symbol>
+<symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 6 9 17l-5-5" />
+</symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m9 18 6-6-6-6" />
+</symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m15 18-6-6 6-6" />
+</symbol>
+<symbol id="i-zoom-in" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</symbol>
+<symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="10" />
+  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+  <path d="M2 12h20" />
+</symbol>
+<symbol id="i-huggingface" viewBox="0 0 24 24" fill="currentColor"><path d="M1.4446 11.5059c0 1.1021.1673 2.1585.4847 3.1563-.0378-.0028-.0691-.0058-.1058-.0058-.4209 0-.8015.16-1.0704.4512-.3454.3737-.4984.8335-.4316 1.293a1.576 1.576 0 0 0 .2148.5978c-.2319.1864-.4018.4456-.4844.7578-.0646.2448-.131.7543.2149 1.2794a1.4552 1.4552 0 0 0-.0625.1055c-.208.3923-.2207.8372-.0371 1.25.2783.6258.9696 1.1175 2.3126 1.6467.8356.3292 1.5988.5411 1.6056.543 1.1046.2847 2.104.4277 2.969.4277 1.4173 0 2.4754-.3849 3.1525-1.1446 1.538.2651 2.791.1403 3.592.006.6773.7555 1.7332 1.1387 3.1467 1.1387.8649 0 1.8643-.143 2.969-.4278.0068-.0019.77-.2138 1.6056-.543 1.343-.5292 2.0343-1.0208 2.3126-1.6466.1836-.4129.171-.8577-.037-1.25a1.4685 1.4685 0 0 0-.0626-.1056c.346-.525.2795-1.0346.2149-1.2793-.0826-.3122-.2525-.5714-.4844-.7579.11-.1816.1831-.3788.2148-.5977.0669-.4595-.0862-.9193-.4316-1.293-.2688-.2913-.6495-.4513-1.0704-.4513-.0209 0-.0376.0008-.0588.0018.3162-.9966.4846-2.0518.4846-3.1523 0-5.807-4.7362-10.5144-10.5789-10.5144-5.8426 0-10.5788 4.7073-10.5788 10.5144Zm10.5788-9.4831c5.2727 0 9.5476 4.246 9.5476 9.483a9.4201 9.4201 0 0 1-.2696 2.2365c-.0039-.0047-.0079-.011-.0117-.0156-.274-.3255-.6679-.5059-1.1075-.5059-.352 0-.714.1155-1.0763.3438-.2403.1517-.5058.422-.7793.7598-.2534-.3492-.608-.5832-1.0137-.6465a1.5174 1.5174 0 0 0-.2344-.0176c-.9263 0-1.4828.7993-1.6935 1.5177-.1046.2426-.6065 1.3482-1.3614 2.0978-1.1681 1.1601-1.4458 2.3534-.8396 3.6382-.843.1029-1.5836.0927-2.365-.006.5906-1.212.3626-2.4388-.8426-3.6322-.755-.7496-1.2568-1.8552-1.3614-2.0978-.2107-.7184-.7673-1.5177-1.6935-1.5177-.078 0-.1568.0054-.2344.0176-.4057.0633-.7604.2973-1.0137.6465-.2735-.3379-.539-.6081-.7794-.7598-.3622-.2283-.7243-.3438-1.0762-.3438-.4266 0-.8094.171-1.0821.4786a9.4208 9.4208 0 0 1-.2598-2.1936c0-5.237 4.2749-9.483 9.5475-9.483zM8.6443 7.0036c-.4838.0043-.9503.2667-1.1934.7227-.3536.6633-.1006 1.4873.5645 1.84.351.1862.4883-.5261.836-.6485.3107-.1095.841.399 1.0078.086.3536-.6634.1025-1.4874-.5625-1.84a1.3659 1.3659 0 0 0-.6524-.1602Zm6.8403 0c-.2199-.002-.4426.05-.6504.1602-.665.3526-.9181 1.1766-.5645 1.84.1669.313.6971-.1955 1.0079-.086.3476.1224.4867.8347.838.6485.6649-.3527.916-1.1767.5624-1.84-.243-.456-.7096-.7184-1.1934-.7227Zm-9.7565 1.418a.8768.8768 0 0 0-.877.877c0 .4846.3925.877.877.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zm12.6434 0c-.4845 0-.879.3925-.879.877 0 .4846.3945.877.879.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zM8.7927 11.459c-.179-.003-.2793.1107-.2793.416 0 .8097.3874 2.125 1.4279 2.924.207-.7123 1.3453-1.2832 1.5079-1.2012.2315.1167.2191.4417.6074.7266.3884-.285.374-.6098.6056-.7266.1627-.082 1.3009.4889 1.5079 1.2012 1.0404-.799 1.4278-2.1144 1.4278-2.924 0-1.2212-1.583.6402-3.5413.6485-1.4686-.0061-2.7266-1.0558-3.2639-1.0645zM4.312 14.4768c.5792.365 1.6964 2.2751 2.1056 3.0177.1371.2488.371.3536.582.3536.4188 0 .7465-.4138.0391-.9395-1.0636-.791-.6914-2.0846-.1836-2.1642a.4302.4302 0 0 1 .0664-.004c.4616 0 .666.7892.666.7892s.5959 1.4898 1.6213 2.508c.942.9356 1.062 1.703.4961 2.6661-.0164-.004-.0159.0236-.1484.2149-.1853.2673-.4322.4688-.7188.6152-.5062.2269-1.1397.2696-1.7833.2696-1.037 0-2.1017-.1824-2.6975-.336-.0293-.0075-3.6505-.9567-3.1916-1.8224.0771-.1454.2033-.2031.3633-.2031.6463 0 1.823.9551 2.3283.9551.113 0 .196-.0865.2285-.2031.2249-.8045-3.2787-1.0522-2.9846-2.1642.0519-.1967.193-.2757.3907-.2754.854 0 2.7704 1.4923 3.172 1.4923.0307 0 .0525-.0085.0645-.0274.2012-.3227.1096-.5865-1.3087-1.4395-1.4182-.8533-2.4315-1.329-1.8653-1.9416.0651-.0707.1574-.1015.2695-.1015.8611.0002 2.8948 1.84 2.8948 1.84s.5487.5683.8809.5683c.0762 0 .1416-.0315.1855-.1054.2355-.3946-2.1858-2.2183-2.3224-2.971-.0926-.51.0641-.7676.3555-.7676-.0006.008.1701-.0285.4942.1759zm16.2257.5918c-.1366.7526-2.5579 2.5764-2.3224 2.9709.044.074.1092.1055.1855.1055.3321 0 .881-.5684.881-.5684s2.0336-1.8397 2.8947-1.84c.1121 0 .2044.0308.2695.1016.5662.6125-.447 1.0882-1.8653 1.9415-1.4183.853-1.51 1.1168-1.3087 1.4396.012.0188.0337.0273.0644.0273.4016 0 2.3181-1.4923 3.1721-1.4923.1977-.0002.3388.0787.3907.2754.294 1.112-3.2095 1.3597-2.9846 2.1642.0325.1166.1156.2032.2285.2032.5054 0 1.682-.9552 2.3283-.9552.16 0 .2862.0577.3633.2032.459.8656-3.1623 1.8149-3.1916 1.8224-.5958.1535-1.6605.336-2.6975.336-.6351 0-1.261-.0409-1.7638-.2599-.2949-.1472-.5488-.3516-.7383-.625-.0411-.0682-.1026-.1476-.1426-.205-.5726-.9679-.455-1.7371.4903-2.676 1.0254-1.0182 1.6212-2.508 1.6212-2.508s.2044-.7891.666-.7891a.4318.4318 0 0 1 .0665.0039c.5078.0796.88 1.3732-.1836 2.1642-.7074.5257-.3797.9395.039.9395.211 0 .445-.1047.5821-.3535.4092-.7426 1.5264-2.6527 2.1056-3.0178.5588-.3524.99-.1816.8497.5918z"/></symbol><symbol id="i-googlescholar" viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></symbol><symbol id="i-file-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" />
+</symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" />
+</symbol>
+
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></symbol><symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol></svg>
+<nav aria-label="Sections"><a href="#top">About</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a></nav>
+<main class="wrap">
+<section class="hero" aria-label="About Yuwei Yang">
+<div class="intro">
+<h1><a href="https://scholar.google.com/citations?user=qyGKp0AAAAAJ" title="Yuwei Yang · Google Scholar">Yuwei Yang</a></h1>
+<div class="position"><span>Pixels and Code</span> · <span>Multimodal Learning</span> · <span>Generative AI</span></div>
+<p>I’m a third-year PhD student at the <strong>Australian National University</strong>, supervised by <i data-person>Liang Zheng</i> and <i data-person>Dylan Campbell</i>, and co-supervised by <i data-person>Yuan-sen Ting</i>. I’ve also collaborated with <i data-person>Yuhui Yuan</i> and <i data-person>Serena Yeung-Levy</i>.</p>
+<p>My current research focuses on how multimodal foundation models understand and generate structured visual content, such as charts, diagrams, and infographics. I study how to reconstruct <strong>editable code</strong> from images and how code can guide image generation in <strong>pixel space</strong>. I’m exploring whether a single model can combine both capabilities. I also investigate reward modeling and reinforcement learning algorithms for post-training image generation models and multimodal large language models (MLLMs).</p>
+<p>I’m currently a Research Scientist Intern at <a href="#canva"><img src="assets/canva.png" alt="">Canva</a>. Previously, I was a Visiting PhD Student at <a href="#stanford"><img src="assets/stanford.png" alt="">Stanford’s MARVL Lab</a> and a Research Intern at <a href="#msra"><img src="assets/microsoft.png" alt="">Microsoft Research Asia</a>.</p>
+<p>Before joining ANU, I studied at Sichuan University, where I earned a bachelor’s degree in Electronic Information Engineering in 2020 and a master’s degree in Information and Communication Engineering in 2023. My master’s research with <i data-person>Yinjie Lei</i> focused on 3D scene understanding.</p>
+<div class="social">
+<a href="mailto:yuwei.yang@anu.edu.au"><i data-i="mail"></i>yuwei.yang@anu.edu.au</a>
+<a href="https://scholar.google.com/citations?user=qyGKp0AAAAAJ"><i data-i="googlescholar"></i>Google Scholar</a>
+<a href="https://github.com/yuweiyang-anu"><i data-i="github"></i>GitHub</a>
+<a href="https://www.linkedin.com/in/yuwei-yang-41173a323/"><i data-i="linkedin"></i>LinkedIn</a>
+<a class="x-profile" href="https://x.com/Yuwei_Yang_ANU" aria-label="X profile of Yuwei Yang" title="@Yuwei_Yang_ANU on X"><i data-i="x"></i></a>
+</div>
+</div>
+<div class="portrait">
+ <img src="assets/personal-photo.png" alt="Yuwei Yang" fetchpriority="high">
+</div>
+</section>
+<section id="publications">
+<h2>Publications</h2>
+<div id="papers"></div>
+<noscript>Please enable JavaScript to browse the publication list.</noscript>
+</section>
+<section id="experience"><h2>Research Experience</h2>
+<div class="role" id="canva">
+ <div class="org"><img src="assets/canva.png" alt=""><div><h3>Canva</h3><time>Jul 2025 – Jul 2026<br>Oct 2026 – Present</time></div></div>
+ <div><h4>Research Scientist Intern</h4>
+ <div class="launch-ranks">
+  <h5><a href="https://www.canva.com/ai-research/craft-api/">DesignArena global rankings <i data-i="arrow-up-right"></i></a> <time>At launch · 22 Oct 2026</time></h5>
+  <div class="rank-pair">
+   <div><b>#2</b><div><strong>Canva Research</strong>Image generation labs</div></div>
+   <div><b>#4</b><div><strong>Canva Craft</strong>Image generation models</div></div>
+  </div>
+ </div>
+ <p><strong><a href="#craft">Craft</a>.</strong> I build a pipeline to synthesize and curate structured visual data. I design the reward model for Craft’s image renderer and contribute to post-training.</p>
+ <p><strong><a href="#style-match">Style Match</a>.</strong> Managed the training data pipeline for all three style transfer modes and contributed to model training.</p></div>
+<div class="duo">
+<div class="project" id="craft">
+ <div class="showcase">
+  <button class="slides" aria-label="Enlarge Canva Craft gallery">
+   <img src="assets/craft0.png" data-slide="0" alt="Landscape examples from the Canva Craft launch gallery">
+   <img src="assets/craft3.png" data-slide="3" alt="DesignArena ranking of image generation labs at launch" hidden>
+   <img src="assets/craft4.png" data-slide="4" alt="DesignArena ranking of image generation models at launch" hidden>
+   <span><i data-i="zoom-in"></i></span>
+  </button>
+  <div class="picker" aria-label="Craft launch gallery" role="group">
+   <button aria-pressed="true" data-img="0">Gallery</button>
+   <button aria-pressed="false" data-img="3">Labs</button>
+   <button aria-pressed="false" data-img="4">Models</button>
+  </div>
+ </div>
+ <div>
+  <h3><a href="https://www.canva.com/ai-research/craft-api/">Canva Craft <i data-i="arrow-up-right"></i></a><small>Image foundation model for text-to-image generation</small></h3>
+  <div class="craft-info" aria-live="polite" aria-atomic="true">
+   <div class="launch">DesignArena · Oct 2026</div>
+   <div class="craft-ranking">
+    <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+     <path d="M6 5H2c0 5 2 7 6 7m10-7h4c0 5-2 7-6 7" fill="none" stroke="#bf790d" stroke-width="2" stroke-linejoin="round"/>
+     <path fill="#c47a0c" d="M10.5 14h3v3q0 2 3 2H7.5q3 0 3-2Z"/>
+     <path fill="#f5b52c" d="M5 2h14v5c0 5-3 9-7 9S5 12 5 7Z"/>
+     <path fill="#fff9de" d="m12 4 1.25 2.65 2.9.4-2.1 2.05.5 2.9L12 10.6 9.45 12l.5-2.9-2.1-2.05 2.9-.4Z"/>
+     <rect x="6" y="19" width="12" height="3" rx="1" fill="#e59b16"/>
+    </svg>
+    <strong>Canva Craft · Launch gallery</strong>
+   </div>
+   <p></p>
+  </div>
+ </div>
+</div>
+<div class="project" id="style-match">
+ <div class="showcase">
+  <div class="poster" data-theme="Dusk">
+  <svg viewBox="0 0 400 225" role="img" aria-label="Illustration of a landscape poster with switchable color palettes">
+   <rect width="400" height="225" fill="var(--sky)"/>
+   <text x="20" y="34" font-family="Manrope, sans-serif" font-weight="800" font-size="11" letter-spacing="3" fill="var(--ink1)">FIELD NOTES  /  01</text>
+   <text x="18" y="100" font-family="Instrument,serif" font-size="73" fill="var(--ink1)">Highlands</text>
+   <circle cx="321" cy="88" r="53" fill="var(--sun)"/>
+   <path d="M0 135L86 113L172 142L250 102L289 115L356 91L400 98V225H0Z" fill="var(--hill)"/>
+   <path d="M0 123Q100 114 211 171Q355 99 400 129V225H0" fill="var(--valley)"/>
+   <path d="M0 199Q121 131 238 183T400 156V225H0" fill="var(--ink1)"/>
+   <path d="M230 174Q320 187 243 197T254 226H203Q155 209 231 200T230 174" fill="var(--sky)"/>
+  </svg>
+  </div>
+  <div class="picker palettes" role="group" aria-label="Illustrative palette demo, not model output"><span>Demo</span>
+   <button aria-pressed="true">Dusk</button><button aria-pressed="false">Sea</button><button aria-pressed="false">Print</button>
+  </div>
+ </div>
+ <div>
+  <h3><a href="https://www.canva.com/design-school/resources/style-match/">Style Match <i data-i="arrow-up-right"></i></a><small>Image editing</small></h3>
+  <div class="launch"><span class="live"></span> Live in Canva by April 2026</div>
+  <p>Restyle multiple elements at once using a text prompt, one reference image or a blend of styles from several images.</p>
+ </div>
+</div>
+</div>
+</div>
+<div class="role" id="stanford">
+ <div class="org"><img src="assets/stanford.png" alt=""><div><h3>Stanford University</h3><time>Aug 2026 – Oct 2026</time></div></div>
+ <div><h4>Visiting PhD Student <span><a href="https://marvl.stanford.edu/">MARVL Lab</a></span></h4>
+ <div class="supervisor">Supervisor: Prof. <i data-person>Serena Yeung-Levy</i></div>
+ <h5><a href="https://bioloom-clip.github.io/">BioLoom <i data-i="arrow-up-right"></i></a> <span>#1 of 12 models in zero-shot classification and bidirectional retrieval</span></h5>
+ <p>Built <a href="https://huggingface.co/datasets/ChartFoundation/Loom52M">Loom52M</a> (52.4M image–text pairs) and trained <a href="https://huggingface.co/ChartFoundation/BioLoom-models">BioLoom</a>, a biomedical VLM.</p>
+ <p class="baselines">BioLoom outperformed <a href="https://huggingface.co/google/embeddinggemma-biomed"><img src="assets/google.png" alt="Google ">EmbeddingGemma-Biomed</a>, <a href="https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224"><img src="assets/microsoft.png" alt="Microsoft ">BiomedCLIP</a> and <a href="https://huggingface.co/google/medsiglip-448"><img src="assets/google.png" alt="Google ">MedSigLIP</a>.</p>
+ <ul class="bio-gains">
+  <li><strong>Zero-shot classification</strong><div><b>8.54–16.23 percentage points</b> higher accuracy across 67 tasks.</div></li>
+  <li><strong>BioLoomBench</strong><div><b>1.75–64.16 percentage points</b> higher bidirectional mean Recall@1.</div></li>
+  <li><strong>BioMedFlickr</strong><div><b>1.67–2.59×</b> the baselines’ bidirectional mean Recall@1.</div></li>
+ </ul>
+ </div>
+</div>
+<div class="role" id="msra">
+ <div class="org"><img src="assets/microsoft.png" alt=""><div><h3>Microsoft Research Asia</h3><time>Jan 2025 – Jun 2025</time></div></div>
+ <div><h4>Research Intern <span>Visual Computing Group</span></h4>
+ <p><strong>Image generation evaluation.</strong> Assessed factual accuracy and relational fidelity in generated infographics.</p>
+ <p><strong>Image-to-code generation.</strong> Explored how to recover editable code that preserves visual content and layout.</p></div>
+</div>
+</section>
+<section id="education"><h2>Education</h2>
+<div class="role">
+ <div class="org"><img src="assets/anu.png" alt=""><div><h3>PhD</h3><time>Jun 2024 – Present</time></div></div>
+ <div><h4>Australian National University</h4>
+ <div>Engineering and Computer Science</div>
+ <dl class="role-details">
+  <dt>Primary supervisors</dt>
+  <dd><i data-person>Liang Zheng</i> and <i data-person>Dylan Campbell</i></dd>
+  <dt>Co-supervisor</dt>
+  <dd><i data-person>Yuan-sen Ting</i></dd>
+ </dl></div>
+</div>
+<div class="role">
+ <div class="org"><img src="assets/scu.png" alt=""><div><h3>Master’s degree</h3><time>Sep 2020 – Jun 2023</time></div></div>
+ <div><h4>Sichuan University</h4>
+ <div>Information and Communication Engineering</div>
+ <dl class="role-details">
+  <dt>Supervisor</dt>
+  <dd><i data-person>Yinjie Lei</i></dd>
+ </dl></div>
+</div>
+<div class="role">
+ <div class="org"><img src="assets/scu.png" alt=""><div><h3>Bachelor’s degree</h3><time>Sep 2016 – Aug 2020</time></div></div>
+ <div><h4>Sichuan University</h4>
+ <div>Electronic Information Engineering</div></div>
+</div>
+</section>
+<section id="service"><h2>Academic Service &amp; Honors</h2>
+<div class="role"><h3>Peer review</h3><div>
+ <h4><a href="https://neurips.cc/Conferences/2026/ProgramCommittee#main-reviewer-top-reviewer">NeurIPS 2026 · Top Main Reviewer</a></h4>
+ <dl class="role-details">
+  <dt>Conferences</dt>
+  <dd>CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, ACM&nbsp;MM, BMVC, ICPR</dd>
+  <dt>Journals</dt>
+  <dd>TPAMI, IJCV, TCSVT, TVCG</dd>
+ </dl></div></div>
+<div class="role"><h3>Selected awards</h3><div>Outstanding Master’s Thesis Award <span>· 2023</span><br>Young Eagle Award, School of Electronic Information <span>· 2023</span></div></div>
+</section>
+</main>
+<footer class="wrap"><a href="mailto:yuwei.yang@anu.edu.au">yuwei.yang@anu.edu.au</a><a href="#top">Back to top <i data-i="arrow-up"></i></a></footer>
+<dialog id="figure"><button aria-label="Close figure" autofocus>×</button><img alt=""><h3></h3><div class="links"></div></dialog>
+</body></html>

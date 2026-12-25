@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 152" fill="none">
+  <defs>
+    <linearGradient id="range" x2="0" y2="1">
+      <stop stop-color="#4e91de"/><stop offset="1" stop-color="#b8def7"/>
+    </linearGradient>
+    <linearGradient id="code">
+      <stop stop-color="#407bd1"/><stop offset="1" stop-color="#5987dd"/>
+    </linearGradient>
+    <path id="star" d="M3 0h3v3h3v3H6v3H3V6H0V3h3Z"/>
+    <path id="bracket" d="M24 0h10v9H24v9h-9v9h9v9h10v9H24v-7h-9v-9H6V16h9V7h9Z"/>
+  </defs>
+  <!-- A stepped landscape breaks into individual pixels and lines of code. -->
+  <g transform="translate(10 6)" shape-rendering="crispEdges">
+    <path fill="#d6e9ff" d="M27 86h17V75h12V64h10V54h12V43h15v12h12v12h12v12h15v19H27Z"/>
+    <path fill="#ffcd7d" d="M141 30h15v5h6v6h5v15h-5v6h-6v5h-15v-5h-6v-6h-5V41h5v-6h6Z"/>
+    <path fill="url(#range)" d="M42 104h21V94h13V83h12V72h10V62h10V52h13v10h10v10h10v10h11v11h12v11h13v9H42Z"/>
+    <path fill="white" d="M88 72h10V62h10V52h13v10h10v10h-10v-5h-8v10h-9v-5h-6v6H88Z"/>
+    <path fill="#82d1d8" d="M103 107h15V97h12V87h17V77h13V67h12v11h10v9h-10v10h-14v9h-13v7h-42Z"/>
+    <path stroke="#8bb7ee" stroke-width="3" d="M16 113h55m-14 8h40m9 0h18m-44 8h33m20-8h14M9 95h20M25 47h27m-8-6h18m93 76h12"/>
+    <path fill="#75b6ec" d="M176 54h8v8h-8zm11 15h10v10h-10zm-9 26h9v9h-9zm29-10h6v6h-6zm16-28h6v6h-6zM25 76h6v6h-6zm168-41h6v6h-6z"/>
+    <path fill="#8bd4d6" d="M201 50h8v8h-8zm-4 54h7v7h-7zm-28 6h5v5h-5zm55-34h6v6h-6zM62 27h5v5h-5z"/>
+    <g fill="url(#code)">
+      <use href="#bracket" x="241" y="49"/>
+      <use href="#bracket" transform="translate(350 49) scale(-1 1)"/>
+      <path d="M300 40h9v15h-5v14h-5v14h-5v14h-5v7h-9V89h5V75h5V61h5V47h5Z"/>
+    </g>
+    <g stroke-width="6">
+      <path stroke="#82a9ed" d="M366 45h34m7 0h19m-42 26h22m10 0h38m-90 26h24"/>
+      <path stroke="#7dced2" d="M375 58h17m8 0h41m-62 26h32m30-39h11"/>
+      <path stroke="#c0d8f8" d="M419 84h32m-54 13h27m-59 13h14m68-52h17m-2 13h10"/>
+    </g>
+    <use href="#star" x="102" y="17" fill="#80bdd8"/>
+    <use href="#star" x="248" y="25" fill="#86abed"/>
+    <use href="#star" x="324" y="111" fill="#75c7c9"/>
+    <use href="#star" x="473" y="89" fill="#ffcc79"/>
+    <path fill="#a7c9ef" d="M351 24h5v5h-5zm-112 81h5v5h-5zm192 8h5v5h-5zm52-61h4v4h-4z"/>
+  </g>
+</svg>
